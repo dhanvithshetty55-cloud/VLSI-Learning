@@ -1,1 +1,1 @@
-Project status: documentation in progress.
+Project status: digital design review completed 
